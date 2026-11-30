@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ANIMATED HEADER BANNER (TEAL TO WINE GRADIENT) -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,40:14b8a6,80:e11d48,100:9f1239&height=220&section=header&text=Umm-e-Hani&fontSize=62&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Web%20Developer%20%7C%20AI%20%26%20Data%20Science%20Specialist&descAlignY=55&descAlign=50" width="100%" alt="Header Banner" />
+<img src="assets/banner.png" />
 
 <!-- ANIMATED TYPING SVG -->
 <p align="center">
